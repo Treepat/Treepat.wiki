@@ -1,6 +1,6 @@
 Expressions with increasing indentation levels represent parent-child relations.
 
-## Example 1
+## Example
 **Treepat Expression**
 ```
 A
