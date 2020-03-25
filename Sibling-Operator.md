@@ -1,6 +1,6 @@
 Expressions at the same indentation level represent subtrees that are at the same level (their roots are siblings). 
 
-## Example 1
+## Example
 **Treepat Expression**
 ```
 A
