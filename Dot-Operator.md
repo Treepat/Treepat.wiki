@@ -1,6 +1,6 @@
 The dot operator serves the same purpose as `.` does in regular expressions. The `.` operator accepts any single node.
 
-## Example 1
+## Example
 **Treepat Expression**
 ```
 .
