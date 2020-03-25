@@ -1,6 +1,6 @@
 Expressions at the same indentation level that are separated by the union operator `|` denote alternative subtrees that can be matched.
 
-## Example 1
+## Example
 **Treepat Expression**
 ```
 E
