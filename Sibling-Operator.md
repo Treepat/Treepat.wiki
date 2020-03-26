@@ -3,9 +3,8 @@ Expressions at the same indentation level represent subtrees that are at the sam
 ## Example
 **Treepat Expression**
 ```
-A
-    B
-    C
+B
+C
 ```
 **Target Tree**
 ```
