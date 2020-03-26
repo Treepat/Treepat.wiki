@@ -9,3 +9,4 @@
    * [Child Operator](https://github.com/Treepat/Treepat/wiki/Child-Operator)
    * [Union Operator](https://github.com/Treepat/Treepat/wiki/Union-Operator)
    * [Breadth Closure Operator](https://github.com/Treepat/Treepat/wiki/Breadth-Closure-Operator)
+* [Examples](https://github.com/Treepat/Treepat/wiki/Examples)
