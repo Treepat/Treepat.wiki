@@ -1,4 +1,4 @@
-When the `@` operator is used in addition to the `*` operator, it means that the pattern can repeat across subsequently deeper levels in the tree. The `@` operator, called **pivot** denotes the node that will be the parent of the next repeated subtree.
+When the `@` operator is used in addition to the `#` operator, it means that the pattern can repeat across subsequently deeper levels in the tree. The `@` operator, called **pivot** denotes the node that will be the parent of the next repeated subtree.
 
 ## Example
 **Treepat Expression**
