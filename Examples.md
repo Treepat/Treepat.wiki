@@ -273,3 +273,5 @@ B:9(5)
 ```
 B:11(12)
 ```
+## Example Code
+For example on how you can use the Treepat library see [Samples repository](https://github.com/Treepat/Treepat-Samples)
